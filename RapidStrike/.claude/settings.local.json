@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild:*)",
+      "Bash(xargs -I {} sh -c 'echo \"\"\"\"=== {} ===\"\"\"\" && cat {}/Contents.json')",
+      "Bash(cat:*)",
+      "Bash(xargs:*)",
+      "Bash(pod install:*)",
+      "Bash(swiftc -parse:*)",
+      "Bash(git -C /Users/hades/Desktop/Code/11/1119-2/RapidStrike checkout HEAD -- RapidStrike/ArenaViewController.swift)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
